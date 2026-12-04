@@ -18,19 +18,45 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      document.documentElement.setAttribute('data-i18n-pending', '');
+      setTimeout(function () {
+        document.documentElement.removeAttribute('data-i18n-pending');
+      }, 800);
+    })();
+  </script>
 </head>
 <body>
   <nav id="navbar">
     <div class="nav-container">
       <a href="#home" class="logo">BONE COLLECTOR</a>
       <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#highlights">Highlights</a>
-        <a href="#merch">Merch</a>
-        <a href="#booking">Book</a>
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#highlights" data-i18n="nav_highlights">Highlights</a>
+        <a href="#merch" data-i18n="nav_merch">Merch</a>
+        <a href="#booking" data-i18n="nav_book">Book</a>
       </div>
       <div class="nav-cta">
-        <a href="https://bonecollector.store" target="_blank" class="btn-shop">SHOP</a>
+        <div class="lang-switcher" id="lang-switcher">
+          <button type="button" class="lang-toggle" id="lang-toggle" aria-expanded="false" aria-haspopup="listbox" aria-controls="lang-menu" data-i18n-aria="switcher_label" aria-label="Language">
+            <svg class="lang-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20"></path>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            <span class="lang-current" id="lang-current">English</span>
+          </button>
+          <ul class="lang-menu" id="lang-menu" role="listbox" hidden>
+            <li role="presentation"><button type="button" role="option" data-lang="en" aria-selected="true">English</button></li>
+            <li role="presentation"><button type="button" role="option" data-lang="zh-Hans" aria-selected="false">简体中文</button></li>
+            <li role="presentation"><button type="button" role="option" data-lang="zh-Hant" aria-selected="false">繁體中文</button></li>
+            <li role="presentation"><button type="button" role="option" data-lang="ja" aria-selected="false">日本語</button></li>
+            <li role="presentation"><button type="button" role="option" data-lang="ko" aria-selected="false">한국어</button></li>
+            <li role="presentation"><button type="button" role="option" data-lang="fil" aria-selected="false">Filipino</button></li>
+          </ul>
+        </div>
+        <a href="https://bonecollector.store" target="_blank" class="btn-shop" data-i18n="nav_shop">SHOP</a>
       </div>
     </div>
   </nav>
@@ -39,38 +65,39 @@
     <div class="video-frame">
       <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg">
         <source src="assets/highlight-small.mp4" type="video/mp4">
+        <span data-i18n="video_unsupported">Your browser does not support the video tag.</span>
       </video>
     </div>
     <div class="hero-content">
-      <p class="eyebrow">Streetball Icon</p>
+      <p class="eyebrow" data-i18n="hero_eyebrow">Streetball Icon</p>
       <h1>BONE<br>COLLECTOR</h1>
-      <p class="tagline">The Most Dangerous Streetball Player in the World</p>
+      <p class="tagline" data-i18n="hero_tagline">The Most Dangerous Streetball Player in the World</p>
       <div class="hero-buttons">
-        <a href="#highlights" class="btn primary">Watch Highlights</a>
-        <a href="https://bonecollector.store" target="_blank" class="btn secondary">Shop Merch</a>
+        <a href="#highlights" class="btn primary" data-i18n="hero_watch">Watch Highlights</a>
+        <a href="https://bonecollector.store" target="_blank" class="btn secondary" data-i18n="hero_shop_merch">Shop Merch</a>
       </div>
     </div>
-    <div class="scroll-indicator">Scroll</div>
+    <div class="scroll-indicator" data-i18n="hero_scroll">Scroll</div>
   </section>
 
   <section id="about" class="section about">
     <div class="container">
       <div class="about-text">
-        <h2>THE LEGEND</h2>
-        <p class="lead">Larry “Bone Collector” Williams earned his name the hard way — by breaking ankles and collecting bones on the blacktop of Rucker Park.</p>
-        <p>Born in Tyler, Texas and raised in Pasadena, California, Williams became a streetball phenomenon at the Entertainers Basketball Classic. He won MVP five consecutive years (2001–2006), a record that still stands. SLAM Magazine named him the Most Dangerous Streetball Player in the World. He has challenged NBA stars, trained current pros, and continues to run clinics worldwide while coaching the next generation.</p>
+        <h2 data-i18n="about_heading">THE LEGEND</h2>
+        <p class="lead" data-i18n="about_lead">Larry “Bone Collector” Williams earned his name the hard way — by breaking ankles and collecting bones on the blacktop of Rucker Park.</p>
+        <p data-i18n="about_body">Born in Tyler, Texas and raised in Pasadena, California, Williams became a streetball phenomenon at the Entertainers Basketball Classic. He won MVP five consecutive years (2001–2006), a record that still stands. SLAM Magazine named him the Most Dangerous Streetball Player in the World. He has challenged NBA stars, trained current pros, and continues to run clinics worldwide while coaching the next generation.</p>
         <div class="stats">
-          <div class="stat"><span>5x</span> EBC MVP</div>
-          <div class="stat"><span>SLAM</span> Most Dangerous</div>
-          <div class="stat"><span>AND1</span> Mixtape Tour</div>
+          <div class="stat"><span>5x</span> <span data-i18n="stat_ebc_mvp">EBC MVP</span></div>
+          <div class="stat"><span>SLAM</span> <span data-i18n="stat_most_dangerous">Most Dangerous</span></div>
+          <div class="stat"><span>AND1</span> <span data-i18n="stat_mixtape">Mixtape Tour</span></div>
         </div>
       </div>
       <div class="photo-grid">
         <div class="photo-frame">
-          <img src="assets/stage-arms.jpg" alt="Bone Collector on stage in a red #23 Ball Up jersey with arms outstretched" class="pos-stage-arms">
+          <img src="assets/stage-arms.jpg" alt="Bone Collector on stage in a red #23 Ball Up jersey with arms outstretched" class="pos-stage-arms" data-i18n-alt="alt_stage_arms">
         </div>
         <div class="photo-frame">
-          <img src="assets/tank-headband.jpg" alt="Bone Collector in a white tank top and headband, with Bone Collector script overlay" class="pos-tank-headband">
+          <img src="assets/tank-headband.jpg" alt="Bone Collector in a white tank top and headband, with Bone Collector script overlay" class="pos-tank-headband" data-i18n-alt="alt_tank">
         </div>
       </div>
     </div>
@@ -78,17 +105,17 @@
 
   <section id="gallery" class="section gallery">
     <div class="container">
-      <h2>ON THE COURT</h2>
-      <p class="section-sub">Real photos from the floor.</p>
+      <h2 data-i18n="gallery_heading">ON THE COURT</h2>
+      <p class="section-sub" data-i18n="gallery_sub">Real photos from the floor.</p>
       <div class="photo-grid">
         <div class="photo-frame">
-          <img src="assets/player-duo.jpg" alt="Bone Collector in a white tank top and headband standing with a teammate in a Scarborough Shooting Stars #11 jersey" class="pos-player-duo">
+          <img src="assets/player-duo.jpg" alt="Bone Collector in a white tank top and headband standing with a teammate in a Scarborough Shooting Stars #11 jersey" class="pos-player-duo" data-i18n-alt="alt_duo">
         </div>
         <div class="photo-frame">
-          <img src="assets/player-back-bench.jpg" alt="Bone Collector sitting on a gym bench, seen from behind, in a black BONE COLLECTOR #3 jersey" class="pos-player-back-bench">
+          <img src="assets/player-back-bench.jpg" alt="Bone Collector sitting on a gym bench, seen from behind, in a black BONE COLLECTOR #3 jersey" class="pos-player-back-bench" data-i18n-alt="alt_bench">
         </div>
         <div class="photo-frame">
-          <img src="assets/jersey-back.jpg" alt="Back of a maroon BONE COLLECTOR #23 jersey on the court" class="pos-jersey-back">
+          <img src="assets/jersey-back.jpg" alt="Back of a maroon BONE COLLECTOR #23 jersey on the court" class="pos-jersey-back" data-i18n-alt="alt_jersey">
         </div>
       </div>
     </div>
@@ -96,8 +123,8 @@
 
   <section id="highlights" class="section highlights">
     <div class="container">
-      <h2>ANKLE BREAKERS</h2>
-      <p class="section-sub">Watch the moves that made the name.</p>
+      <h2 data-i18n="highlights_heading">ANKLE BREAKERS</h2>
+      <p class="section-sub" data-i18n="highlights_sub">Watch the moves that made the name.</p>
       <div class="highlight-grid">
         <div class="yt-frame">
           <iframe src="https://www.youtube-nocookie.com/embed/26-uz8v3gkQ" title="Bone Collector Ankle Breaker Mixtape 2016" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -110,23 +137,23 @@
         </div>
       </div>
       <div class="cta-row">
-        <a href="https://www.youtube.com/channel/UCOyx-8B2DdflokylwxIWv4w" target="_blank" class="btn secondary">Full Channel on YouTube</a>
+        <a href="https://www.youtube.com/channel/UCOyx-8B2DdflokylwxIWv4w" target="_blank" class="btn secondary" data-i18n="highlights_youtube">Full Channel on YouTube</a>
       </div>
     </div>
   </section>
 
   <section id="merch" class="section merch">
     <div class="container">
-      <h2>THE COLLECTION</h2>
-      <p class="section-sub">Wear the legend. Official Bone Collector gear.</p>
+      <h2 data-i18n="merch_heading">THE COLLECTION</h2>
+      <p class="section-sub" data-i18n="merch_sub">Wear the legend. Official Bone Collector gear.</p>
       <div class="photo-grid merch-grid">
         <div class="photo-frame">
-          <img src="assets/merch-jerseys.jpg" alt="Official Bone Collector jerseys in red, white, and black with the COLLECTOR wordmark, skull, and star" class="pos-merch">
+          <img src="assets/merch-jerseys.jpg" alt="Official Bone Collector jerseys in red, white, and black with the COLLECTOR wordmark, skull, and star" class="pos-merch" data-i18n-alt="alt_merch">
         </div>
         <div class="merch-info">
-          <h3>Official Jerseys</h3>
-          <p>Red, white, and black mesh with the signature COLLECTOR wordmark, skull, and star. Built for the court and the culture.</p>
-          <a href="https://bonecollector.store" target="_blank" class="btn primary">Shop the Store</a>
+          <h3 data-i18n="merch_jerseys">Official Jerseys</h3>
+          <p data-i18n="merch_body">Red, white, and black mesh with the signature COLLECTOR wordmark, skull, and star. Built for the court and the culture.</p>
+          <a href="https://bonecollector.store" target="_blank" class="btn primary" data-i18n="merch_shop">Shop the Store</a>
         </div>
       </div>
     </div>
@@ -134,12 +161,12 @@
 
   <section id="booking" class="section booking">
     <div class="container">
-      <h2>BOOK A CLINIC</h2>
-      <p class="section-sub">Bring the Bone Collector to your gym, camp, or event. Ball-handling clinics, open runs, and private training available.</p>
+      <h2 data-i18n="booking_heading">BOOK A CLINIC</h2>
+      <p class="section-sub" data-i18n="booking_sub">Bring the Bone Collector to your gym, camp, or event. Ball-handling clinics, open runs, and private training available.</p>
       <div class="booking-card">
-        <p>Email: <a href="mailto:bonecollectorlive@yahoo.com">bonecollectorlive@yahoo.com</a></p>
-        <p>Instagram: <a href="https://instagram.com/bonecollector6" target="_blank">@bonecollector6</a></p>
-        <p>Phone: (626) 346-9694</p>
+        <p><span data-i18n="label_email">Email:</span> <a href="mailto:bonecollectorlive@yahoo.com">bonecollectorlive@yahoo.com</a></p>
+        <p><span data-i18n="label_instagram">Instagram:</span> <a href="https://instagram.com/bonecollector6" target="_blank">@bonecollector6</a></p>
+        <p><span data-i18n="label_phone">Phone:</span> (626) 346-9694</p>
       </div>
     </div>
   </section>
@@ -151,12 +178,13 @@
         <a href="https://instagram.com/bonecollector6" target="_blank">Instagram</a>
         <a href="https://www.youtube.com/channel/UCOyx-8B2DdflokylwxIWv4w" target="_blank">YouTube</a>
         <a href="https://twitter.com/bonecollector23" target="_blank">Twitter</a>
-        <a href="https://bonecollector.store" target="_blank">Store</a>
+        <a href="https://bonecollector.store" target="_blank" data-i18n="footer_store">Store</a>
       </div>
-      <p class="copyright">© 2026 Bone Collector. All rights reserved. Larry Williams.</p>
+      <p class="copyright" data-i18n="footer_copyright">© 2026 Bone Collector. All rights reserved. Larry Williams.</p>
     </div>
   </footer>
 
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
