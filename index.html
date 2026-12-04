@@ -36,10 +36,11 @@
   </nav>
 
   <section id="home" class="hero">
-    <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg">
-      <source src="assets/highlight-small.mp4" type="video/mp4">
-    </video>
-    <div class="hero-overlay"></div>
+    <div class="video-frame">
+      <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg">
+        <source src="assets/highlight-small.mp4" type="video/mp4">
+      </video>
+    </div>
     <div class="hero-content">
       <p class="eyebrow">Streetball Icon</p>
       <h1>BONE<br>COLLECTOR</h1>
@@ -54,20 +55,22 @@
 
   <section id="about" class="section about">
     <div class="container">
-      <div class="about-grid">
-        <div class="about-text">
-          <h2>THE LEGEND</h2>
-          <p class="lead">Larry “Bone Collector” Williams earned his name the hard way — by breaking ankles and collecting bones on the blacktop of Rucker Park.</p>
-          <p>Born in Tyler, Texas and raised in Pasadena, California, Williams became a streetball phenomenon at the Entertainers Basketball Classic. He won MVP five consecutive years (2001–2006), a record that still stands. SLAM Magazine named him the Most Dangerous Streetball Player in the World. He has challenged NBA stars, trained current pros, and continues to run clinics worldwide while coaching the next generation.</p>
-          <div class="stats">
-            <div class="stat"><span>5x</span> EBC MVP</div>
-            <div class="stat"><span>SLAM</span> Most Dangerous</div>
-            <div class="stat"><span>AND1</span> Mixtape Tour</div>
-          </div>
+      <div class="about-text">
+        <h2>THE LEGEND</h2>
+        <p class="lead">Larry “Bone Collector” Williams earned his name the hard way — by breaking ankles and collecting bones on the blacktop of Rucker Park.</p>
+        <p>Born in Tyler, Texas and raised in Pasadena, California, Williams became a streetball phenomenon at the Entertainers Basketball Classic. He won MVP five consecutive years (2001–2006), a record that still stands. SLAM Magazine named him the Most Dangerous Streetball Player in the World. He has challenged NBA stars, trained current pros, and continues to run clinics worldwide while coaching the next generation.</p>
+        <div class="stats">
+          <div class="stat"><span>5x</span> EBC MVP</div>
+          <div class="stat"><span>SLAM</span> Most Dangerous</div>
+          <div class="stat"><span>AND1</span> Mixtape Tour</div>
         </div>
-        <div class="about-media">
-          <img src="assets/stage-arms.jpg" alt="Bone Collector on stage in a red #23 Ball Up jersey with arms outstretched" class="featured-img">
-          <img src="assets/tank-headband.jpg" alt="Bone Collector in a white tank top and headband, with Bone Collector script overlay" class="secondary-img">
+      </div>
+      <div class="photo-grid">
+        <div class="photo-frame">
+          <img src="assets/stage-arms.jpg" alt="Bone Collector on stage in a red #23 Ball Up jersey with arms outstretched" class="pos-stage-arms">
+        </div>
+        <div class="photo-frame">
+          <img src="assets/tank-headband.jpg" alt="Bone Collector in a white tank top and headband, with Bone Collector script overlay" class="pos-tank-headband">
         </div>
       </div>
     </div>
@@ -77,15 +80,15 @@
     <div class="container">
       <h2>ON THE COURT</h2>
       <p class="section-sub">Real photos from the floor.</p>
-      <div class="gallery-grid">
-        <div class="gallery-item">
-          <img src="assets/player-duo.jpg" alt="Bone Collector in a white tank top and headband standing with a teammate in a Scarborough Shooting Stars #11 jersey">
+      <div class="photo-grid">
+        <div class="photo-frame">
+          <img src="assets/player-duo.jpg" alt="Bone Collector in a white tank top and headband standing with a teammate in a Scarborough Shooting Stars #11 jersey" class="pos-player-duo">
         </div>
-        <div class="gallery-item">
-          <img src="assets/player-back-bench.jpg" alt="Bone Collector sitting on a gym bench, seen from behind, in a black BONE COLLECTOR #3 jersey">
+        <div class="photo-frame">
+          <img src="assets/player-back-bench.jpg" alt="Bone Collector sitting on a gym bench, seen from behind, in a black BONE COLLECTOR #3 jersey" class="pos-player-back-bench">
         </div>
-        <div class="gallery-item wide">
-          <img src="assets/jersey-back.jpg" alt="Back of a maroon BONE COLLECTOR #23 jersey on the court">
+        <div class="photo-frame">
+          <img src="assets/jersey-back.jpg" alt="Back of a maroon BONE COLLECTOR #23 jersey on the court" class="pos-jersey-back">
         </div>
       </div>
     </div>
@@ -95,11 +98,16 @@
     <div class="container">
       <h2>ANKLE BREAKERS</h2>
       <p class="section-sub">Watch the moves that made the name.</p>
-      <div class="video-wrapper">
-        <video controls poster="assets/highlight-poster.jpg">
-          <source src="assets/highlight-video.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
+      <div class="highlight-grid">
+        <div class="yt-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/26-uz8v3gkQ" title="Bone Collector Ankle Breaker Mixtape 2016" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="yt-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/Z0ixO2tgSI0" title="&quot;I'ma Slap The Hell Out Of YOU!&quot; Trash Talker LITERALLY Got ANKLES BROKEN By Bone Collector!" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="yt-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/NNKIqwII9tY" title="Bone Collector Breaks FlightReacts Ankles" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
       </div>
       <div class="cta-row">
         <a href="https://www.youtube.com/channel/UCOyx-8B2DdflokylwxIWv4w" target="_blank" class="btn secondary">Full Channel on YouTube</a>
@@ -111,8 +119,10 @@
     <div class="container">
       <h2>THE COLLECTION</h2>
       <p class="section-sub">Wear the legend. Official Bone Collector gear.</p>
-      <div class="merch-showcase">
-        <img src="assets/merch-jerseys.jpg" alt="Official Bone Collector jerseys in red, white, and black with the COLLECTOR wordmark, skull, and star">
+      <div class="photo-grid merch-grid">
+        <div class="photo-frame">
+          <img src="assets/merch-jerseys.jpg" alt="Official Bone Collector jerseys in red, white, and black with the COLLECTOR wordmark, skull, and star" class="pos-merch">
+        </div>
         <div class="merch-info">
           <h3>Official Jerseys</h3>
           <p>Red, white, and black mesh with the signature COLLECTOR wordmark, skull, and star. Built for the court and the culture.</p>
